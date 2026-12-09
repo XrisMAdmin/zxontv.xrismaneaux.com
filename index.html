@@ -73,7 +73,11 @@ iframe.embed{width:100%;border:0;border-radius:20px;display:block;background:var
  </section>
  <section id="videos">
   <h2>Videos</h2>
-  <div class="card"><div><strong>@ZXonTV.xrismaneaux</strong><p>New releases, visuals and live sessions land on the official YouTube channel first.</p></div><a class="btn primary" href="https://www.youtube.com/@ZXonTV.xrismaneaux" target="_blank" rel="noopener">Open channel</a></div>
+  <div class="vid"><iframe id="ytp" src="https://www.youtube.com/embed/videoseries?list=UUTYmeTlj092whb09ncy8P2g&enablejsapi=1" title="Latest videos from ZXonTV" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+  <div class="card soon"><div><strong>@ZXonTV.xrismaneaux</strong><p>New releases, visuals and live sessions land on the official YouTube channel first.</p></div><a class="btn primary" href="https://www.youtube.com/@ZXonTV.xrismaneaux" target="_blank" rel="noopener">Open channel</a></div>
+  <div class="below"><a class="btn primary" href="https://www.youtube.com/@ZXonTV.xrismaneaux?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@ZXonTV.xrismaneaux/videos" target="_blank" rel="noopener">All videos on YouTube</a></div>
+  <script>window.onYouTubeIframeAPIReady=function(){new YT.Player('ytp',{events:{onError:function(){document.getElementById('videos').classList.add('novid')}}})};</script>
+  <script src="https://www.youtube.com/iframe_api" async></script>
  </section>
  <section id="follow">
   <h2>Follow ZXonTV</h2>
